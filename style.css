@@ -1,0 +1,23 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: black;
+
+}
+.Presentacion{
+    background-color: rgb(199, 190, 178);
+    border: solid 2px rgb(255, 0, 128);
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    padding: auto;
+}
+
+.formulario{
+    background-color: rgb(199, 190, 178);
+    border: solid 2px rgb(255, 0, 128);
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    padding: auto;
+}
